@@ -1,0 +1,29 @@
+img{
+    width: 300px;
+    height: 350px;
+    
+
+
+}
+.movie-details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    height: 100%;
+    background-color: #111010;
+    text-align: center;
+    color: #7d2f2f;
+    
+}
+p{
+    width: 50%;
+    font-size: 10px;
+}
+iframe{
+    width: 560px;
+    height: 315px;
+    padding: 20px;
+    margin: 20px;
+}

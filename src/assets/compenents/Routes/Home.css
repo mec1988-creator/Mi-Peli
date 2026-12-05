@@ -1,0 +1,17 @@
+/*pc*/
+.partDown {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/*table*/
+@media (max-width: 768px) {
+  .partDown {
+    grid-template-columns: repeat(3, minmax(100px, 1fr));
+    gap: 10px;
+    padding: 10px;
+  object-fit: contain;
+  }
+}

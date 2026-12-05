@@ -1,0 +1,77 @@
+.movieCard{
+    display: flex;
+    align-items: top;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    height: 100%;
+    background-color: #1c1c2b;
+    border-radius: 12px;
+    
+   
+    color:rgb(199, 54, 54);
+    transition: 0.3s;
+    padding: 5px;
+    margin: 0px;
+    flex-shrink: 0;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    text-decoration-color: rgb(41, 185, 58);
+    overflow: hidden;
+
+}
+.movieCard:hover{
+    transform: translate(-4px);
+
+}
+.movieCard img{
+    width: 100%;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    border-radius: 8px;
+    height: 270px;
+    
+    
+}
+h3{
+    font-size: 14px;
+    color: #fff;
+    margin: 8px 0;
+    padding: 2px;
+    
+}
+a{
+    text-decoration: none;
+    text-decoration-line: none;
+}
+.info{
+    display: flex;
+    
+    align-items: center;
+    justify-content: space-around;
+
+    padding: 4px;
+    
+   
+
+}
+/*table*/
+@media (min-width: 600px) {
+    .movieCard {
+        width: 200px;
+        height: 300px;
+    }
+}
+/*mobile*/
+@media (max-width: 350px) {
+    .movieCard {
+        width: 150px;
+        height: 225px;
+    }
+    .movieCard h3{
+        font-size: 12px;
+    }
+}

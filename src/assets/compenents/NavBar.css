@@ -1,0 +1,42 @@
+.navbar{
+    background-color: rgb(26, 166, 115);
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+  
+
+}
+.list{
+  text-align: center;
+   border-radius: 8px;
+   margin: 20px;
+   margin-right:10px;
+   cursor: pointer;
+user-select: none;
+padding: 5px ;
+font-size: 20px;
+padding: 5px 10px;   
+}
+
+
+h3{
+    user-select: none;
+    text-align: center;
+    color: white;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    font-family: "Comic Sans MS", cursive;
+    text-transform: initial;
+    
+    border-radius: 8px;
+    border: 2px solid white;
+    
+
+}
+.list:hover{
+    background: #d2d824;
+    transform: translateY(-1.5px);
+    
+}
+
+
